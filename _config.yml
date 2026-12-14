@@ -123,16 +123,16 @@ author:
 footer_links:
   - title: Facebook
     url: https://fb.com/consanpaolino
-    icon: fa-brands fa-facebook
+    icon: fab fa-facebook
   - title: Instagram
     url: https://instagram.com/consanpaolino
-    icon: fa-brands fa-instagram
+    icon: fab fa-instagram
   - title: TikTok
     url: https://www.tiktok.com/@contrade.san.paol
-    icon: fa-brands fa-tiktok
-  - title: youtube
+    icon: fab fa-tiktok
+  - title: Youtube
     url: https://www.youtube.com/channel/UC8fqZye7eBrSWTbd5dzyUCg
-    icon: fa-brands fa-youtube
+    icon: fab fa-youtube
 
 jekyll-minifier:
   compress_css: false
