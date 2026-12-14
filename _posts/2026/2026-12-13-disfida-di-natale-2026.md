@@ -13,14 +13,14 @@ In una freddissima mattinata della **domenica 13 Dicembre** si è disputata la D
 
 <!-- more -->
 
-La gara ha visto sfidarsi i balestrieri presenti secondo le regole di una classica gara sociale su bersaglio singolo LITAB: un tiro di prova ciascuno e poi tre tiri a turno i cui punteggi vanno sommati. L'unica differenza è stata una fase successiva con il tiro all'albero di Natale che ha sancito tra i primi tre in classifica il "Primo tra i Primi".
+La gara ha visto sfidarsi i balestrieri presenti secondo le regole di una classica gara sociale su bersaglio singolo LITAB: un tiro di prova ciascuno e poi tre tiri a turno i cui punteggi vanno sommati. L'unica differenza è stata una fase successiva con il tiro al bersaglio con l'albero di Natale che ha sancito tra i primi tre in classifica il titolo di "Primo tra i Primi".
 
 <figure class="align-center">
     <img src="/assets/images/2026/2026-csp-disfida-natale-bersaglio-natale.webp" alt="Bersaglio finale con albero di Natale">
   <figcaption>Bersaglio finale con albero di Natale</figcaption>
 </figure>
 
-Questa la classifica finale (medesima per la prima parte della gara):
+Questa la classifica finale che è risultata medesima per la prima parte della gara:
 
 * 1° - Giovanni Barsanti
 * 2° - Francesco Bianchini
